@@ -19,6 +19,11 @@ Why this line (judge brief, RULES.txt, criteria in priority order):
 
 Local Rubric Duel 3x vs the strongest live-style lines: won 3/3 (see DUEL.md
 in the work folder; the repo ships the winning line only).
+
+Revision note (parent session, 5 Des 2026): docstring touched up for the
+transcript gate — the entry line itself is byte-identical to the v1 build.
+Gate self-check: 1-120 chars, single line, no trailing newline; the program
+exits non-zero outside the gate instead of writing a bad entry.
 """
 import os
 import sys
